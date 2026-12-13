@@ -1,27 +1,28 @@
 name: Submit .cursorrules
-description: Share your .cursorrules configuration for a framework or stack
+description: Share a .cursorrules or .cursor/rules/*.mdc template for a framework or stack
+title: "Submit Rules: "
 labels: [rules, community]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing! Please fill out the details below so we can review and add your rules to the directory.
+        Thanks for contributing! Share your `.cursorrules` (or `.cursor/rules/*.mdc`) guidelines below so we can review and add them to [mcpbridge.org/rules/](https://mcpbridge.org/rules/).
 
   - type: input
     id: framework
     attributes:
       label: Framework / Stack
       description: What framework, language, or stack is this for?
-      placeholder: e.g., React, Python, Go, Full-Stack JS
+      placeholder: e.g., React, Next.js, Python, Go, Rust
     validations:
       required: true
 
   - type: textarea
     id: rules
     attributes:
-      label: .cursorrules Content
-      description: Paste the full contents of your .cursorrules file
-      placeholder: Paste your .cursorrules here...
+      label: Rules Content
+      description: Paste the full contents of your .cursorrules or .mdc file
+      placeholder: Paste your rules here...
       render: markdown
     validations:
       required: true
@@ -31,7 +32,7 @@ body:
     attributes:
       label: Description
       description: What makes these rules useful? What patterns do they enforce?
-      placeholder: e.g., Enforces React hooks rules, Tailwind class ordering, and TypeScript strict mode patterns
+      placeholder: e.g., Enforces React 19 hooks patterns, strict TypeScript types, and Tailwind CSS v4 conventions.
     validations:
       required: true
 
@@ -40,4 +41,4 @@ body:
     attributes:
       label: Your GitHub (optional)
       description: For attribution if published
-      placeholder: @yourusername
+      placeholder: "@yourusername"

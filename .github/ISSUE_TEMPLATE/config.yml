@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Try the OpenAPI → MCP Converter
+    url: https://mcpbridge.org/convert/
+    about: Convert any OpenAPI 3.x JSON or YAML spec directly in your browser.
+  - name: Read the Full Documentation
+    url: https://mcpbridge.org/docs/
+    about: Setup guides for Claude Desktop, Cursor, VS Code, Docker, and MCP security.
+  - name: Report a Parser Library Bug
+    url: https://github.com/stormlive-ai/mcp-bridge-parser/issues/new/choose
+    about: Issues or PRs specifically for the mcp-bridge-parser npm package.
+  - name: Contact the Team
+    url: https://mcpbridge.org/contact/
+    about: Direct questions, partnerships, or takedown requests.

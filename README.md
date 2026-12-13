@@ -1,93 +1,200 @@
-# MCP-Bridge — OpenAPI to MCP Converter & Server Directory
+<div align="center">
 
-**Browser-based OpenAPI → MCP conversion. 500+ API configs. 400+ MCP servers indexed. 27 framework rules. Zero backend.**
+<img src="./assets/logo.svg" alt="MCP-Bridge Logo" width="80" height="80" />
 
-[![Website](https://img.shields.io/badge/Website-mcpbridge.org-blue)](https://mcpbridge.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+# MCP-Bridge
 
-**[mcpbridge.org](https://mcpbridge.org)** — The fastest way to connect any REST API to AI assistants like Claude Desktop, Cursor, and Cline. Paste your OpenAPI v3 spec and get a ready-to-use MCP server configuration instantly — all in your browser, no data leaves your machine.
+**Browser-based OpenAPI → MCP converter, 1,019 verified API integration guides, 86 hand-checked native MCP servers, and 28 framework rules.**
 
-## What is MCP-Bridge?
+[![Website](https://img.shields.io/badge/Website-mcpbridge.org-6366f1?style=flat)](https://mcpbridge.org/)
+[![API Guides](https://img.shields.io/badge/API_Guides-1%2C019-38bdf8?style=flat)](https://mcpbridge.org/directory/)
+[![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-86-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
+[![mcp-bridge-parser](https://img.shields.io/npm/v/mcp-bridge-parser?label=mcp-bridge-parser&color=818cf8)](https://www.npmjs.com/package/mcp-bridge-parser)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-MCP-Bridge is a complete platform for the Model Context Protocol (MCP) ecosystem:
+[Live Converter](https://mcpbridge.org/convert/) · [API Directory](https://mcpbridge.org/directory/) · [MCP Servers](https://mcpbridge.org/mcp-server/) · [Docs](https://mcpbridge.org/docs/) · [Submit a Server](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new/choose)
 
-| Feature | Description | Link |
-|---------|-------------|------|
-| **OpenAPI → MCP Converter** | Paste any OpenAPI v3 JSON/YAML spec, get MCP config in seconds | [Try it](https://mcpbridge.org/convert) |
-| **API Config Directory** | 500+ pre-built MCP configurations for popular APIs | [Browse](https://mcpbridge.org/directory) |
-| **MCP Server Index** | 400+ native MCP servers with quality scores and health checks | [Explore](https://mcpbridge.org/directory?tab=mcp-servers) |
-| **Server Comparison** | Compare MCP servers side-by-side by features, stars, and score | [Compare](https://mcpbridge.org/compare-servers) |
-| **Framework Rules** | 27 .cursorrules files for Cursor AI optimization | [Download](https://mcpbridge.org/directory?tab=frameworks) |
-| **Blog & Guides** | 21 tutorials on MCP setup, security, and integration | [Read](https://mcpbridge.org/blog) |
+</div>
 
-## Why MCP-Bridge?
+---
 
-- **Zero backend** — The converter runs entirely in your browser. Your API specs never touch a server.
-- **No signup** — No accounts, no payments, no data collection.
-- **Privacy by design** — All parsing is local. Enterprise-grade security without enterprise complexity.
-- **Comprehensive** — From GitHub and Stripe to PostgreSQL and Figma — one platform for all MCP needs.
+## What Is MCP-Bridge?
 
-## Getting Started
+**[mcpbridge.org](https://mcpbridge.org/)** is an open developer resource for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — helping you connect REST APIs and native MCP servers to **Claude Desktop**, **Cursor**, **VS Code**, **Windsurf**, and **Claude Code** without guesswork.
 
-```bash
-# 1. Go to mcpbridge.org
-# 2. Find your API or paste an OpenAPI spec
-# 3. Copy the generated MCP config
-# 4. Add to your MCP client:
+Every launch command published on MCP-Bridge is verified against a real, published package (official vendor MCP servers first, cloud-provider servers for AWS/Azure, and the open-source `@ivotoby/openapi-mcp-server` bridge for arbitrary OpenAPI specs).
+
+| Resource | What's Inside | Link |
+| :--- | :--- | :--- |
+| **OpenAPI → MCP Converter** | Paste any OpenAPI 3.0 / 3.1 JSON or YAML spec to generate an MCP config — runs 100% locally in your browser | [mcpbridge.org/convert](https://mcpbridge.org/convert/) |
+| **API Integration Directory** | 1,019 public API guides with verified launch commands, OS config paths, env vars, and machine-readable `/config/{api}.json` URLs | [mcpbridge.org/directory](https://mcpbridge.org/directory/) |
+| **Native MCP Server Index** | 86 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
+| **Server Comparison** | Compare native MCP servers side-by-side by transport, auth model, stars, and verification details | [mcpbridge.org/compare-servers](https://mcpbridge.org/compare-servers/) |
+| **Framework Rules** | 28 ready-to-use `.cursorrules` templates for React, Next.js, TypeScript, Python, Rust, Go, and more | [mcpbridge.org/rules](https://mcpbridge.org/rules/) |
+| **Technical Docs & Blog** | 8 engineering guides and 25 articles covering MCP architecture, authentication, Docker hardening, and ecosystem research | [mcpbridge.org/docs](https://mcpbridge.org/docs/) · [Blog](https://mcpbridge.org/blog/) |
+
+---
+
+## Architecture Overview
+
+```mermaid
+flowchart LR
+    subgraph Sources["Specs & Servers"]
+        S1["OpenAPI 3.0 / 3.1<br/>(JSON or YAML)"]
+        S2["Verified Native<br/>MCP Servers (86)"]
+    end
+
+    subgraph Platform["MCP-Bridge"]
+        P1["mcp-bridge-parser<br/>(100% Client-Side)"]
+        P2["Verified Launch Configs<br/>(Official / OpenAPI Bridge)"]
+    end
+
+    subgraph Clients["MCP Clients"]
+        C1["Claude Desktop"]
+        C2["Cursor IDE"]
+        C3["VS Code / Windsurf"]
+        C4["Claude Code"]
+    end
+
+    S1 --> P1 --> P2
+    S2 --> P2
+    P2 --> C1 & C2 & C3 & C4
 ```
 
-### Claude Desktop
-Add to `claude_desktop_config.json`:
+---
+
+## Quick Start
+
+### 1. Native MCP Server (stdio)
+
+Drop a verified config into `claude_desktop_config.json`, `.cursor/mcp.json`, or `.vscode/mcp.json`:
+
 ```json
 {
   "mcpServers": {
-    "github": {
+    "stripe": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "args": ["-y", "@stripe/mcp", "--tools=all"],
       "env": {
-        "GITHUB_TOKEN": "your-token-here"
+        "STRIPE_SECRET_KEY": "rk_test_your_restricted_key"
       }
     }
   }
 }
 ```
 
-### Cursor
-Add to `.cursor/mcp.json` in your project root.
+### 2. Remote MCP Server (Streamable HTTP)
 
-### VS Code
-Use with any MCP-compatible VS Code extension.
+Many official vendors now ship hosted Streamable HTTP endpoints that require no local runtime:
 
-## Supported APIs (Sample)
-
-GitHub, Stripe, Slack, PostgreSQL, Notion, Figma, OpenAI, Supabase, Cloudflare, Discord, Linear, Sentry, Datadog, PagerDuty, Jira, Confluence, Okta, Auth0, and 500+ more.
-
-## What is MCP?
-
-The Model Context Protocol (MCP) is an open standard that connects AI assistants with external tools and data sources. Think of it as USB-C for AI — a universal protocol that lets any AI client talk to any backend service. Learn more in our [complete MCP guide](https://mcpbridge.org/blog/what-is-mcp).
-
-## Repository Structure
-
-```
-mcp-bridge-docs/
-├── README.md          # This file
-├── LICENSE            # MIT License
-├── CODE_OF_CONDUCT.md # Community standards
-├── CONTRIBUTING.md    # How to contribute
-└── docs/
-    └── openapi-to-mcp.md  # Converter tool guide
+```json
+{
+  "mcpServers": {
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer YOUR_GITHUB_PAT"
+      }
+    }
+  }
+}
 ```
 
-## Related Repositories
+### 3. Any OpenAPI 3.x REST API
 
-- [mcp-bridge](https://github.com/stormlive-ai/mcp-bridge) — Main website source (Next.js 16, TypeScript, Tailwind CSS)
-- [mcp-bridge-parser](https://github.com/stormlive-ai/mcp-bridge-parser) — Core OpenAPI → MCP parsing library (npm: `mcp-bridge-parser`)
+Convert any OpenAPI spec at **[mcpbridge.org/convert/](https://mcpbridge.org/convert/)** (or programmatically with [`mcp-bridge-parser`](https://github.com/stormlive-ai/mcp-bridge-parser)) and run it locally with [`@ivotoby/openapi-mcp-server`](https://www.npmjs.com/package/@ivotoby/openapi-mcp-server):
 
-## License
+```json
+{
+  "mcpServers": {
+    "my-api": {
+      "command": "npx",
+      "args": ["-y", "@ivotoby/openapi-mcp-server"],
+      "env": {
+        "OPENAPI_SPEC_PATH": "https://api.example.com/openapi.json",
+        "API_BASE_URL": "https://api.example.com",
+        "API_HEADERS": "Authorization:Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
+```
 
-MIT — see [LICENSE](LICENSE).
+> [!TIP]
+> See **[docs/client-setup.md](./docs/client-setup.md)** for exact config file paths across macOS, Windows, and Linux for Claude Desktop, Cursor, VS Code, Windsurf, and Claude Code.
 
 ---
 
-Built by [stormlive-ai](https://github.com/stormlive-ai).  
-Website: [mcpbridge.org](https://mcpbridge.org)
+## Community Submissions
+
+This repository is the official community intake hub for **[mcpbridge.org](https://mcpbridge.org/)**. Want to get your MCP server, OpenAPI spec, or `.cursorrules` listed?
+
+| Action | Template |
+| :--- | :--- |
+| **Submit a Native MCP Server** | [Open MCP Server Submission →](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new?template=submit-mcp-server.yml) |
+| **Suggest a Public OpenAPI API** | [Open API Suggestion →](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new?template=suggest-api.yml) |
+| **Submit `.cursorrules` Template** | [Open Rules Submission →](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new?template=submit-cursorrules.yml) |
+| **Claim or Update an Existing Listing** | [Open Claim / Correction Request →](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new?template=claim-listing.yml) |
+
+Every submission is live-verified before publication (registry lookup on npm/PyPI/crates.io/GHCR/Homebrew or live Streamable HTTP check). Read our full **[Submission & Verification Guide](./docs/submitting-and-verification.md)** and **[Methodology](https://mcpbridge.org/methodology/)**.
+
+---
+
+## Documentation Index
+
+### In This Repository
+
+- **[OpenAPI to MCP Converter Guide](./docs/openapi-to-mcp.md)** — Browser conversion, programmatic `mcp-bridge-parser` usage, and running OpenAPI specs via MCP
+- **[Multi-Client Setup Matrix](./docs/client-setup.md)** — Config file paths, `stdio` vs. Streamable HTTP examples, and troubleshooting for Claude Desktop, Cursor, VS Code, Windsurf, and Claude Code
+- **[Submitting & Verification Standards](./docs/submitting-and-verification.md)** — How community MCP servers and APIs are verified, listed, and claimed
+- **[Contributing Guide](./CONTRIBUTING.md)** — How to submit listings, improve docs, or report bugs
+
+### On `mcpbridge.org/docs/`
+
+- [MCP Protocol Overview](https://mcpbridge.org/docs/mcp-overview/)
+- [Multi-Client Installation Guide](https://mcpbridge.org/docs/installation-guide/)
+- [Claude Desktop Setup & Troubleshooting](https://mcpbridge.org/docs/claude-desktop-setup/)
+- [Cursor IDE & Composer Integration](https://mcpbridge.org/docs/cursor-setup/)
+- [OpenAPI Converter Architecture](https://mcpbridge.org/docs/openapi-converter/)
+- [Tool Parameter Schemas & JSON Type Mapping](https://mcpbridge.org/docs/params/)
+- [Docker MCP Hardening Guide](https://mcpbridge.org/docs/docker-mcp-setup/)
+- [MCP Security & Secret Management](https://mcpbridge.org/docs/mcp-security-guide/)
+
+---
+
+## Repository Structure
+
+```text
+mcp-bridge-docs/
+├── assets/
+│   └── logo.svg                        # MCP-Bridge emblem
+├── docs/
+│   ├── openapi-to-mcp.md               # OpenAPI → MCP conversion guide
+│   ├── client-setup.md                 # Multi-client MCP configuration matrix
+│   └── submitting-and-verification.md  # Verification policy & submission guide
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── config.yml                  # Issue chooser links
+│       ├── submit-mcp-server.yml       # Submit a native MCP server
+│       ├── suggest-api.yml             # Suggest an OpenAPI 3.x API
+│       ├── submit-cursorrules.yml      # Submit framework .cursorrules
+│       └── claim-listing.yml           # Claim or correct an existing listing
+├── CODE_OF_CONDUCT.md                  # Community standards
+├── CONTRIBUTING.md                     # Contribution guide
+├── LICENSE                             # MIT License
+└── README.md                           # This file
+```
+
+---
+
+## Open-Source Ecosystem
+
+- **[mcpbridge.org](https://mcpbridge.org/)** — Live OpenAPI → MCP converter, API directory, and verified MCP server index
+- **[stormlive-ai/mcp-bridge-parser](https://github.com/stormlive-ai/mcp-bridge-parser)** — Open-source TypeScript OpenAPI 3.x → MCP parsing engine ([npm](https://www.npmjs.com/package/mcp-bridge-parser))
+- **[stormlive-ai/mcp-bridge-docs](https://github.com/stormlive-ai/mcp-bridge-docs)** — Documentation, guides, and community directory submissions
+
+---
+
+## License
+
+MIT © [stormlive-ai](https://github.com/stormlive-ai) — see [LICENSE](./LICENSE).

@@ -1,17 +1,18 @@
 name: Suggest an API
-description: Propose an API to be added to the MCP-Bridge directory
+description: Propose a public OpenAPI 3.x API for the mcpbridge.org integration directory
+title: "Suggest API: "
 labels: [api, enhancement]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for suggesting an API! Please provide the details below.
+        Thanks for suggesting an API! We verify that the OpenAPI 3.0/3.1 spec URL is publicly reachable and parses cleanly before publishing an integration guide on [mcpbridge.org/directory/](https://mcpbridge.org/directory/).
 
   - type: input
     id: name
     attributes:
       label: API Name
-      description: What's the name of the API?
+      description: Official name of the API
       placeholder: e.g., GitHub, Stripe, Notion
     validations:
       required: true
@@ -21,7 +22,7 @@ body:
     attributes:
       label: Description
       description: What does this API do?
-      placeholder: e.g., GitHub API for managing repos, issues, and pull requests
+      placeholder: e.g., Manage repositories, issues, and pull requests programmatically.
     validations:
       required: true
 
@@ -29,7 +30,7 @@ body:
     id: url
     attributes:
       label: OpenAPI Spec URL
-      description: Link to the OpenAPI/Swagger specification
+      description: Direct public link to the OpenAPI 3.0 / 3.1 JSON or YAML specification
       placeholder: https://api.example.com/openapi.json
     validations:
       required: true
@@ -37,9 +38,18 @@ body:
   - type: input
     id: docs
     attributes:
-      label: Documentation URL (optional)
-      description: Link to the official API docs
+      label: Documentation URL
+      description: Link to the official API documentation
       placeholder: https://docs.example.com
+    validations:
+      required: true
+
+  - type: input
+    id: native_mcp
+    attributes:
+      label: Official Native MCP Server or Endpoint (optional)
+      description: If this API also offers an official MCP package or Streamable HTTP URL, include it here
+      placeholder: e.g., https://mcp.example.com/mcp or npx -y @example/mcp
 
   - type: dropdown
     id: category
@@ -49,14 +59,14 @@ body:
       options:
         - Developer Tools
         - AI & ML
-        - Data & Analytics
+        - Browser Automation
         - Cloud Infrastructure
         - Communication
-        - Finance & Payments
-        - Design & Creative
-        - Productivity
+        - Data & Analytics
         - Databases
+        - Design & Creative
+        - Finance & Payments
+        - Productivity
         - Security
-        - Other
     validations:
       required: true

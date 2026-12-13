@@ -1,0 +1,118 @@
+name: Submit an MCP Server
+description: Submit a native MCP server for inclusion in the mcpbridge.org directory
+title: "Submit MCP Server: "
+labels: [mcp-server-submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for submitting your MCP server! Every submission is live-verified against its package registry, repository, or remote endpoint before being published on [mcpbridge.org/mcp-server/](https://mcpbridge.org/mcp-server/).
+
+  - type: input
+    id: name
+    attributes:
+      label: Server Name
+      description: Clear display name of your MCP server
+      placeholder: e.g., Stripe MCP Server
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository or Official Docs URL
+      description: Public GitHub repo URL (or official homepage/docs URL for hosted-only servers)
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Short Description (1-2 sentences, max 170 chars)
+      description: Concise summary of what tools and capabilities this MCP server exposes
+      placeholder: e.g., Interact with Stripe payments, customers, invoices, and subscriptions from any MCP client.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Choose the closest directory category
+      options:
+        - Developer Tools
+        - AI & ML
+        - Browser Automation
+        - Cloud Infrastructure
+        - Communication
+        - Data & Analytics
+        - Databases
+        - Design & Creative
+        - Finance & Payments
+        - Productivity
+        - Security
+    validations:
+      required: true
+
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport
+      description: Primary MCP transport supported by this server
+      options:
+        - stdio (local package / CLI)
+        - Streamable HTTP (remote hosted endpoint)
+        - Both stdio and Streamable HTTP
+        - SSE (legacy remote)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime / Distribution
+      options:
+        - npm / npx (Node.js)
+        - PyPI / uvx / pip (Python)
+        - Remote Hosted (no local install)
+        - Docker / GHCR
+        - Homebrew
+        - Cargo / Rust
+        - Go
+        - Source / Binary
+    validations:
+      required: true
+
+  - type: input
+    id: install_command
+    attributes:
+      label: Install / Launch Command or Remote Endpoint URL
+      description: Exact command (e.g. npx -y pkg-name, uvx pkg-name) or HTTPS MCP endpoint URL
+      placeholder: e.g., npx -y your-mcp-server  OR  https://mcp.example.com/mcp
+    validations:
+      required: true
+
+  - type: input
+    id: env_vars
+    attributes:
+      label: Required Environment Variables / Auth (optional)
+      description: Comma-separated env vars or auth method (or "None")
+      placeholder: e.g., EXAMPLE_API_KEY (or OAuth 2.1, or None)
+
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Verification Checklist
+      options:
+        - label: The package, repository, or remote endpoint is publicly accessible and ready to verify
+          required: true
+        - label: I am the author/maintainer (or submitting a verified public server with accurate attribution)
+          required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional Details (optional)
+      description: Key tools/highlights, docs URL, or setup caveats
+      placeholder: e.g., Supports read-only mode via --read-only flag; docs at https://docs.example.com/mcp

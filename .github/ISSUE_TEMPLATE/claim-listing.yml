@@ -1,0 +1,36 @@
+name: Claim or Update a Listing
+description: Claim ownership or request corrections for an existing mcpbridge.org listing
+title: "Claim / Update Listing: "
+labels: [listing-update]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Maintain an MCP server or API listed on [mcpbridge.org](https://mcpbridge.org/)? Use this form to claim your listing or request updates to install commands, docs links, or metadata.
+
+  - type: input
+    id: listing_url
+    attributes:
+      label: Existing mcpbridge.org Listing URL
+      description: Link to the current page on mcpbridge.org
+      placeholder: https://mcpbridge.org/mcp-server/your-server/
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: Official Repository or Homepage URL
+      description: Public repo or domain that proves maintainer affiliation
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: Requested Updates
+      description: List any install command, remote endpoint, description, auth, or docs changes needed
+      placeholder: e.g., Package renamed to `new-pkg-name`; updated docs URL to https://docs.example.com/mcp
+    validations:
+      required: true
