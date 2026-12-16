@@ -4,11 +4,11 @@
 
 # MCP-Bridge
 
-**Browser-based OpenAPI → MCP converter, 1,019 verified API integration guides, 86 hand-checked native MCP servers, and 28 framework rules.**
+**Browser-based OpenAPI → MCP converter, 1,019 verified API integration guides, 91 hand-checked native MCP servers, and 28 framework rules.**
 
 [![Website](https://img.shields.io/badge/Website-mcpbridge.org-6366f1?style=flat)](https://mcpbridge.org/)
 [![API Guides](https://img.shields.io/badge/API_Guides-1%2C019-38bdf8?style=flat)](https://mcpbridge.org/directory/)
-[![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-86-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
+[![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-91-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
 [![mcp-bridge-parser](https://img.shields.io/npm/v/mcp-bridge-parser?label=mcp-bridge-parser&color=818cf8)](https://www.npmjs.com/package/mcp-bridge-parser)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -20,15 +20,18 @@
 
 ## What Is MCP-Bridge?
 
-**[mcpbridge.org](https://mcpbridge.org/)** is an open developer resource for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — helping you connect REST APIs and native MCP servers to **Claude Desktop**, **Cursor**, **VS Code**, **Windsurf**, and **Claude Code** without guesswork.
+**[mcpbridge.org](https://mcpbridge.org/)** is an open developer resource for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — helping you connect REST APIs and native MCP servers to **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **VS Code**, **OpenAI Codex CLI**, **Google Antigravity**, **Gemini CLI**, and **OpenCode** without guesswork.
 
 Every launch command published on MCP-Bridge is verified against a real, published package (official vendor MCP servers first, cloud-provider servers for AWS/Azure, and the open-source `@ivotoby/openapi-mcp-server` bridge for arbitrary OpenAPI specs).
 
 | Resource | What's Inside | Link |
 | :--- | :--- | :--- |
 | **OpenAPI → MCP Converter** | Paste any OpenAPI 3.0 / 3.1 JSON or YAML spec to generate an MCP config — runs 100% locally in your browser | [mcpbridge.org/convert](https://mcpbridge.org/convert/) |
+| **9-Harness Config Validator** | Validate JSON syntax, catch leaked secrets, and translate configs (including Codex CLI TOML) across 9 MCP harnesses | [mcpbridge.org/tools/validator](https://mcpbridge.org/tools/validator/) |
+| **MCP Protocol Tester** | Test JSON-RPC 2.0 and MCP `2026-07-28` `server/discover` payloads, `inputSchema` args, and `Mcp-Method` curl snippets | [mcpbridge.org/tools/mcp-tester](https://mcpbridge.org/tools/mcp-tester/) |
+| **Token Cost Calculator** | Estimate MCP tool-schema context tokens and monthly model costs across Claude 5.5, GPT-6.x/Codex, and Gemini 4 | [mcpbridge.org/tools/token-calculator](https://mcpbridge.org/tools/token-calculator/) |
 | **API Integration Directory** | 1,019 public API guides with verified launch commands, OS config paths, env vars, and machine-readable `/config/{api}.json` URLs | [mcpbridge.org/directory](https://mcpbridge.org/directory/) |
-| **Native MCP Server Index** | 86 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
+| **Native MCP Server Index** | 91 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
 | **Server Comparison** | Compare native MCP servers side-by-side by transport, auth model, stars, and verification details | [mcpbridge.org/compare-servers](https://mcpbridge.org/compare-servers/) |
 | **Framework Rules** | 28 ready-to-use `.cursorrules` templates for React, Next.js, TypeScript, Python, Rust, Go, and more | [mcpbridge.org/rules](https://mcpbridge.org/rules/) |
 | **Technical Docs & Blog** | 8 engineering guides and 25 articles covering MCP architecture, authentication, Docker hardening, and ecosystem research | [mcpbridge.org/docs](https://mcpbridge.org/docs/) · [Blog](https://mcpbridge.org/blog/) |
@@ -41,7 +44,7 @@ Every launch command published on MCP-Bridge is verified against a real, publish
 flowchart LR
     subgraph Sources["Specs & Servers"]
         S1["OpenAPI 3.0 / 3.1<br/>(JSON or YAML)"]
-        S2["Verified Native<br/>MCP Servers (86)"]
+        S2["Verified Native<br/>MCP Servers (91)"]
     end
 
     subgraph Platform["MCP-Bridge"]
