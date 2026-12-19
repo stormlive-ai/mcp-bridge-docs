@@ -4,11 +4,11 @@
 
 # MCP-Bridge
 
-**Browser-based OpenAPI → MCP converter, 1,019 verified API integration guides, 91 hand-checked native MCP servers, and 28 framework rules.**
+**Browser-based OpenAPI → MCP converter, 1,019 verified API integration guides, 99 hand-checked native MCP servers, and 28 framework rules.**
 
 [![Website](https://img.shields.io/badge/Website-mcpbridge.org-6366f1?style=flat)](https://mcpbridge.org/)
 [![API Guides](https://img.shields.io/badge/API_Guides-1%2C019-38bdf8?style=flat)](https://mcpbridge.org/directory/)
-[![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-91-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
+[![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-99-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
 [![mcp-bridge-parser](https://img.shields.io/npm/v/mcp-bridge-parser?label=mcp-bridge-parser&color=818cf8)](https://www.npmjs.com/package/mcp-bridge-parser)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -31,7 +31,7 @@ Every launch command published on MCP-Bridge is verified against a real, publish
 | **MCP Protocol Tester** | Test JSON-RPC 2.0 and MCP `2026-07-28` `server/discover` payloads, `inputSchema` args, and `Mcp-Method` curl snippets | [mcpbridge.org/tools/mcp-tester](https://mcpbridge.org/tools/mcp-tester/) |
 | **Token Cost Calculator** | Estimate MCP tool-schema context tokens and monthly model costs across Claude 5.5, GPT-6.x/Codex, and Gemini 4 | [mcpbridge.org/tools/token-calculator](https://mcpbridge.org/tools/token-calculator/) |
 | **API Integration Directory** | 1,019 public API guides with verified launch commands, OS config paths, env vars, and machine-readable `/config/{api}.json` URLs | [mcpbridge.org/directory](https://mcpbridge.org/directory/) |
-| **Native MCP Server Index** | 91 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
+| **Native MCP Server Index** | 99 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
 | **Server Comparison** | Compare native MCP servers side-by-side by transport, auth model, stars, and verification details | [mcpbridge.org/compare-servers](https://mcpbridge.org/compare-servers/) |
 | **Framework Rules** | 28 ready-to-use `.cursorrules` templates for React, Next.js, TypeScript, Python, Rust, Go, and more | [mcpbridge.org/rules](https://mcpbridge.org/rules/) |
 | **Technical Docs & Blog** | 8 engineering guides and 25 articles covering MCP architecture, authentication, Docker hardening, and ecosystem research | [mcpbridge.org/docs](https://mcpbridge.org/docs/) · [Blog](https://mcpbridge.org/blog/) |
@@ -44,7 +44,7 @@ Every launch command published on MCP-Bridge is verified against a real, publish
 flowchart LR
     subgraph Sources["Specs & Servers"]
         S1["OpenAPI 3.0 / 3.1<br/>(JSON or YAML)"]
-        S2["Verified Native<br/>MCP Servers (91)"]
+        S2["Verified Native<br/>MCP Servers (99)"]
     end
 
     subgraph Platform["MCP-Bridge"]
