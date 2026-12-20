@@ -1,0 +1,2553 @@
+{
+  "generatedAt": "2026-12-20",
+  "license": "MIT",
+  "sourceCatalog": "https://mcpbridge.org/mcp-server/",
+  "auditorTool": "https://mcpbridge.org/tools/security-auditor/",
+  "catalogCount": 99,
+  "methodology": "Each verified MCP server in src/data/mcp-servers.data.ts is rendered into a minimal single-server mcp.json config using its documented launch command/args or remoteUrl plus safe ${ENV_VAR} placeholders for declared environment variables (never literal secrets). Each generated config is evaluated by the exact auditAgentConfig(configJson, 'mcp-json') engine from src/lib/config-security-auditor.ts.",
+  "summary": {
+    "catalogCount": 99,
+    "sourceBreakdown": {
+      "official": 56,
+      "community": 43
+    },
+    "categoryBreakdown": {
+      "Developer Tools": 31,
+      "Data & Analytics": 14,
+      "Productivity": 13,
+      "AI & ML": 9,
+      "Browser Automation": 8,
+      "Databases": 6,
+      "Cloud Infrastructure": 5,
+      "Finance & Payments": 5,
+      "Communication": 4,
+      "Design & Creative": 4
+    },
+    "runtimeBreakdown": {
+      "npm": 46,
+      "python": 32,
+      "other": 16,
+      "docker": 3,
+      "go": 2
+    },
+    "transportBreakdown": {
+      "stdio-only": 45,
+      "dual (stdio + streamable-http)": 44,
+      "streamable-http-only": 10
+    },
+    "supplyChain": {
+      "usesNpx": {
+        "count": 41,
+        "pct": 41.4
+      },
+      "npxUnpinned": {
+        "count": 41,
+        "pctOfAll": 41.4,
+        "pctOfNpx": 100,
+        "explicitFloatingTag": 8,
+        "bareNoVersionTag": 33
+      },
+      "npxPinned": {
+        "count": 0,
+        "pctOfAll": 0,
+        "pctOfNpx": 0
+      },
+      "npxMissingYes": {
+        "count": 5,
+        "pctOfNpx": 12.2
+      },
+      "usesUvx": {
+        "count": 23,
+        "pct": 23.2
+      },
+      "usesUv": {
+        "count": 3,
+        "pct": 3
+      },
+      "usesPipOrPythonCmd": {
+        "count": 1,
+        "pct": 1
+      },
+      "usesNodeDirect": {
+        "count": 4,
+        "pct": 4
+      },
+      "usesDocker": {
+        "count": 2,
+        "pct": 2
+      },
+      "hasRemoteUrl": {
+        "count": 26,
+        "pct": 26.3,
+        "httpsCount": 26,
+        "httpsPct": 100
+      },
+      "remoteOnlyNoLaunch": {
+        "count": 13,
+        "pct": 13.1
+      },
+      "officialVsCommunity": {
+        "officialNpx": 27,
+        "communityNpx": 14,
+        "officialRemoteUrl": 24,
+        "communityRemoteUrl": 2,
+        "officialRequiresApiKey": 33,
+        "communityRequiresApiKey": 9,
+        "officialWithCaveats": 35,
+        "communityWithCaveats": 34
+      }
+    },
+    "credentials": {
+      "requiresApiKey": {
+        "count": 42,
+        "pct": 42.4
+      },
+      "noApiKeyRequired": {
+        "count": 57,
+        "pct": 57.6
+      },
+      "requiredEnvDistribution": {
+        "0": 72,
+        "1": 23,
+        "2": 2,
+        "3+": 2
+      },
+      "optionalOnlyEnvServers": {
+        "count": 16,
+        "pct": 16.2
+      },
+      "zeroEnvServers": {
+        "count": 56,
+        "pct": 56.6
+      },
+      "totalRequiredEnvVars": 33,
+      "totalEnvVars": 75,
+      "avgRequiredEnvVars": 0.33
+    },
+    "governance": {
+      "repoKindBreakdown": {
+        "source": 81,
+        "monorepo": 10,
+        "none": 6,
+        "guide": 2
+      },
+      "licenseBuckets": {
+        "MIT": 59,
+        "Apache-2.0": 18,
+        "Proprietary / Hosted Terms": 7,
+        "Other": 5,
+        "MIT / Apache-2.0 (dual)": 4,
+        "AGPL / GPL": 3,
+        "Unspecified / Missing": 2,
+        "BSD": 1
+      },
+      "exactLicenses": {
+        "MIT": 56,
+        "Apache-2.0": 17,
+        "Hosted service (no public source)": 4,
+        "MIT / Apache-2.0 (project relicensing in progress)": 4,
+        "No license file published in the repository": 2,
+        "AGPL-3.0": 1,
+        "Apache-2.0 (bridge CLI); source-available control plane": 1,
+        "BSD-3-Clause": 1,
+        "CC-BY-SA-4.0": 1,
+        "Custom open dataset license (see repository LICENSE)": 1,
+        "Elastic-2.0": 1,
+        "FSL-1.1-ALv2": 1,
+        "GPL-3.0": 1,
+        "GPL-3.0-only OR MIT": 1,
+        "Hosted service (usage guide repository)": 1,
+        "Managed Snowflake service": 1,
+        "MIT (docs and registry metadata); hosted service": 1,
+        "MIT (server code; underlying sports data subject to API terms)": 1,
+        "MIT (stdio connector); hosted service": 1,
+        "MPL-2.0": 1,
+        "Proprietary npm package (see package LICENSE)": 1
+      },
+      "withCaveats": {
+        "count": 69,
+        "pct": 69.7
+      }
+    },
+    "auditorBaseline": {
+      "averageSecurityScore": 96.7,
+      "gradeDistribution": {
+        "A+": 58,
+        "A": 41,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "F": 0
+      },
+      "severityTotals": {
+        "critical": 0,
+        "high": 0,
+        "medium": 46,
+        "info": 0
+      },
+      "triggeredRuleCounts": {
+        "npx-unpinned-package": 41,
+        "npx-missing-yes": 5
+      }
+    },
+    "tokenTaxComparison": {
+      "assumptions": {
+        "turnsPerSession": 20,
+        "sessionsPerMonth": 60,
+        "eagerMcpStackServers": 5,
+        "eagerMcpStackTokens": 12500,
+        "skillLayer1Tokens": 600,
+        "tokenReductionPct": 95.2
+      },
+      "models": [
+        {
+          "modelId": "deepseek-v4-1-flash-offpeak",
+          "modelName": "DeepSeek-V4.1-Flash-1214 (Off-Peak, 1M)",
+          "inputPerMillion": 0.15,
+          "cachedPerMillion": 0.003,
+          "eagerCachedMonthlyUsd": 0.1552,
+          "eagerUncachedMonthlyUsd": 2.25,
+          "skillCachedMonthlyUsd": 0.0075,
+          "skillUncachedMonthlyUsd": 0.108,
+          "monthlyCachedSavingsUsd": 0.1477,
+          "monthlyUncachedSavingsUsd": 2.142
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "modelName": "Claude Sonnet 5.5 (1M)",
+          "inputPerMillion": 2,
+          "cachedPerMillion": 0.1,
+          "eagerCachedMonthlyUsd": 2.925,
+          "eagerUncachedMonthlyUsd": 30,
+          "skillCachedMonthlyUsd": 0.1404,
+          "skillUncachedMonthlyUsd": 1.44,
+          "monthlyCachedSavingsUsd": 2.7846,
+          "monthlyUncachedSavingsUsd": 28.56
+        },
+        {
+          "modelId": "gemini-4-carbon",
+          "modelName": "Gemini 4 Carbon (1M)",
+          "inputPerMillion": 4,
+          "cachedPerMillion": 0.4,
+          "eagerCachedMonthlyUsd": 8.7,
+          "eagerUncachedMonthlyUsd": 60,
+          "skillCachedMonthlyUsd": 0.4176,
+          "skillUncachedMonthlyUsd": 2.88,
+          "monthlyCachedSavingsUsd": 8.2824,
+          "monthlyUncachedSavingsUsd": 57.12
+        }
+      ]
+    }
+  },
+  "servers": [
+    {
+      "id": "mcp-everything",
+      "name": "Everything Reference",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT / Apache-2.0 (project relicensing in progress)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "filesystem-mcp-server",
+      "name": "Filesystem",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT / Apache-2.0 (project relicensing in progress)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "memory-mcp-server",
+      "name": "Memory Knowledge Graph",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT / Apache-2.0 (project relicensing in progress)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-sequentialthinking",
+      "name": "Sequential Thinking",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT / Apache-2.0 (project relicensing in progress)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-fetch",
+      "name": "Fetch",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-git",
+      "name": "Git",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-time",
+      "name": "Time",
+      "publisher": "Model Context Protocol maintainers",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "github-mcp-server",
+      "name": "GitHub MCP Server",
+      "publisher": "GitHub",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "docker",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "playwright-mcp-server",
+      "name": "Playwright MCP",
+      "publisher": "Microsoft",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-missing-yes",
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "publisher": "Chrome DevTools team (Google)",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "notion-mcp-server",
+      "name": "Notion MCP Server",
+      "publisher": "Notion",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "supabase-mcp-server",
+      "name": "Supabase MCP Server",
+      "publisher": "Supabase",
+      "category": "Databases",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "stripe-mcp-server",
+      "name": "Stripe MCP Server",
+      "publisher": "Stripe",
+      "category": "Finance & Payments",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "cloudflare-mcp-server",
+      "name": "Cloudflare MCP Servers",
+      "publisher": "Cloudflare",
+      "category": "Cloud Infrastructure",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "sentry-mcp-server",
+      "name": "Sentry MCP Server",
+      "publisher": "Sentry",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "FSL-1.1-ALv2",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-missing-yes",
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "figma-mcp-server",
+      "name": "Figma MCP Server",
+      "publisher": "Figma",
+      "category": "Design & Creative",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "guide",
+      "license": "Hosted service (usage guide repository)",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "linear-mcp-server",
+      "name": "Linear MCP Server",
+      "publisher": "Linear",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "none",
+      "license": "Hosted service (no public source)",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "brave-search-mcp",
+      "name": "Brave Search MCP Server",
+      "publisher": "Brave",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "exa-mcp-server",
+      "name": "Exa MCP Server",
+      "publisher": "Exa",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "firecrawl-mcp-server",
+      "name": "Firecrawl MCP Server",
+      "publisher": "Firecrawl",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "publisher": "Upstash",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "postgres-mcp-server",
+      "name": "Postgres MCP Pro",
+      "publisher": "Crystal DBA",
+      "category": "Databases",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "dbhub",
+      "name": "DBHub",
+      "publisher": "Bytebase",
+      "category": "Databases",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-mongodb",
+      "name": "MongoDB MCP Server",
+      "publisher": "MongoDB",
+      "category": "Databases",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 3,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "redis-mcp-server",
+      "name": "Redis MCP Server",
+      "publisher": "Redis",
+      "category": "Databases",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 3,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-neo4j",
+      "name": "Neo4j Cypher MCP Server",
+      "publisher": "Neo4j Labs",
+      "category": "Databases",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 3,
+      "totalEnvCount": 4,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-pinecone",
+      "name": "Pinecone MCP Server",
+      "publisher": "Pinecone",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-snowflake",
+      "name": "Snowflake MCP Server",
+      "publisher": "Snowflake",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "none",
+      "license": "Managed Snowflake service",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "clickhouse-mcp-server",
+      "name": "ClickHouse MCP Server",
+      "publisher": "ClickHouse",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 3,
+      "totalEnvCount": 6,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-airtable",
+      "name": "Airtable MCP Server",
+      "publisher": "Adam Jones (domdomegg)",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "grafana-mcp-server",
+      "name": "Grafana MCP Server",
+      "publisher": "Grafana Labs",
+      "category": "Cloud Infrastructure",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 2,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "docker-mcp-server",
+      "name": "Docker MCP Gateway",
+      "publisher": "Docker",
+      "category": "Cloud Infrastructure",
+      "source": "official",
+      "runtime": "docker",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "awslabs-mcp",
+      "name": "AWS Documentation MCP Server",
+      "publisher": "AWS Labs",
+      "category": "Cloud Infrastructure",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "slack-mcp-server",
+      "name": "Slack MCP Server",
+      "publisher": "Dmitrii Korotovskii (korotovsky)",
+      "category": "Communication",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "n8n-mcp",
+      "name": "n8n-MCP",
+      "publisher": "Romuald Członkowski (czlonkowski)",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 3,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-missing-yes",
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "serena",
+      "name": "Serena",
+      "publisher": "Oraios AI",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "xcodebuildmcp",
+      "name": "XcodeBuildMCP",
+      "publisher": "Sentry (getsentry)",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "browser-tools-mcp",
+      "name": "BrowserTools MCP",
+      "publisher": "AgentDesk AI",
+      "category": "Browser Automation",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "brightdata-mcp",
+      "name": "Bright Data MCP Server",
+      "publisher": "Bright Data",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-missing-yes",
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "apify-mcp-server",
+      "name": "Apify MCP Server",
+      "publisher": "Apify",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-missing-yes",
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-searxng",
+      "name": "SearXNG MCP Server",
+      "publisher": "Ihor Sokoliuk",
+      "category": "Data & Analytics",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "arxiv-mcp-server",
+      "name": "arXiv MCP Server",
+      "publisher": "Joe Blazick (blazickjp)",
+      "category": "AI & ML",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "google-workspace-mcp",
+      "name": "Google Workspace MCP Server",
+      "publisher": "Taylor Wilsdon",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 2,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-obsidian",
+      "name": "Obsidian",
+      "publisher": "Markus Pfundstein",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 3,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "excel-mcp-server",
+      "name": "Excel MCP Server",
+      "publisher": "Haris Musa",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-chart",
+      "name": "AntV Chart MCP Server",
+      "publisher": "AntV (Ant Group)",
+      "category": "Design & Creative",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "publisher": "Graphify Labs",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-proxy",
+      "name": "mcp-proxy",
+      "publisher": "Sergey Parfenyuk (sparfenyuk)",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "tradingview-mcp",
+      "name": "TradingView MCP",
+      "publisher": "Ahmet Taner Atila (atilaahmettaner)",
+      "category": "Finance & Payments",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "deepseek-mcp-server",
+      "name": "DeepSeek MCP Server",
+      "publisher": "arikusi",
+      "category": "AI & ML",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 2,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "maverick-mcp",
+      "name": "MaverickMCP",
+      "publisher": "wshobson",
+      "category": "Finance & Payments",
+      "source": "community",
+      "runtime": "docker",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "headroom",
+      "name": "Headroom",
+      "publisher": "Headroom Labs",
+      "category": "AI & ML",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-server-odoo",
+      "name": "Odoo MCP Server",
+      "publisher": "ivnvxd",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MPL-2.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 3,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "blender-mcp",
+      "name": "Blender MCP",
+      "publisher": "Siddharth Ahuja (ahujasid)",
+      "category": "Design & Creative",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "arch-mcp",
+      "name": "Arch Linux MCP Server",
+      "publisher": "nihalxkumar",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "GPL-3.0-only OR MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "academia-mcp",
+      "name": "Academia MCP",
+      "publisher": "Ilya Gusev",
+      "category": "AI & ML",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 2,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "octocode",
+      "name": "Octocode",
+      "publisher": "Muvon",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "other",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "spotify-mcp-server",
+      "name": "Spotify MCP Server",
+      "publisher": "marcelmarais",
+      "category": "Productivity",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "No license file published in the repository",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "1mcpserver",
+      "name": "1 MCP Server",
+      "publisher": "particlefuture",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "context-mode",
+      "name": "Context Mode",
+      "publisher": "Mert Koseoglu (mksglu)",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Elastic-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "scrapling",
+      "name": "Scrapling",
+      "publisher": "D4Vinci",
+      "category": "Browser Automation",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "BSD-3-Clause",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "mcp-bigquery-server",
+      "name": "BigQuery MCP Server",
+      "publisher": "Oredata (ergut)",
+      "category": "Data & Analytics",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-09-11"
+    },
+    {
+      "id": "claude-code-ultimate-guide",
+      "name": "Claude Code Ultimate Guide",
+      "publisher": "Florian Bruniaux",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "CC-BY-SA-4.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "concord-mcp",
+      "name": "Concord MCP",
+      "publisher": "Concord AI",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "orkas-videostudio",
+      "name": "OrkasVideoStudio",
+      "publisher": "Orkas AI",
+      "category": "Design & Creative",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "emisar-mcp",
+      "name": "Emisar MCP Bridge",
+      "publisher": "Andrew Dryga (Emisar)",
+      "category": "Cloud Infrastructure",
+      "source": "official",
+      "runtime": "go",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0 (bridge CLI); source-available control plane",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "ios-agent-mcp",
+      "name": "iOS Agent Skill",
+      "publisher": "Nagarjuna Reddy",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "roamseo",
+      "name": "RoamSEO",
+      "publisher": "RoamSEO",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "guide",
+      "license": "MIT (docs and registry metadata); hosted service",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "decispher",
+      "name": "Decispher",
+      "publisher": "Decispher",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "none",
+      "license": "Proprietary npm package (see package LICENSE)",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "sightradar-mcp",
+      "name": "SightRadar Face Recognition",
+      "publisher": "SightRadar",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "publisher": "Kunavo",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "agent-desk",
+      "name": "Agent Desk",
+      "publisher": "Yellow Stake",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "agentkit-mcp",
+      "name": "Agentkit MCP",
+      "publisher": "Agikits",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "nextreset-mcp",
+      "name": "NextReset MCP",
+      "publisher": "NextReset (Ibunao)",
+      "category": "Data & Analytics",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Custom open dataset license (see repository LICENSE)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "kilobat-cli",
+      "name": "Kilobat CLI",
+      "publisher": "Philip Seifi",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "other",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "GPL-3.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "agentfem-mcp",
+      "name": "AgentFEM MCP",
+      "publisher": "Haoming Luo",
+      "category": "Data & Analytics",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "hyperconsciousness",
+      "name": "Hyperconsciousness",
+      "publisher": "Louis Beaumont",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "other",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "blockvectra",
+      "name": "BlockVectra",
+      "publisher": "BlockVectra",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "papyrio-mcp",
+      "name": "Papyrio PDF Tools",
+      "publisher": "Atabek Murtazaev (Papyrio)",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "parlel",
+      "name": "Parlel",
+      "publisher": "Parlel",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "none",
+      "license": "Hosted service (no public source)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "mcp-dubai",
+      "name": "MCP Dubai",
+      "publisher": "Mahdi Salmanzade",
+      "category": "Data & Analytics",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "instantreply-mcp",
+      "name": "Instant Reply MCP",
+      "publisher": "Instant Reply",
+      "category": "Communication",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "unlockflow-mcp",
+      "name": "Capital Flow Desk UnlockFlow",
+      "publisher": "Capital Flow Desk",
+      "category": "Finance & Payments",
+      "source": "community",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "dialmcp",
+      "name": "DialMCP",
+      "publisher": "SkillfulAgents (DialMCP)",
+      "category": "Communication",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT (stdio connector); hosted service",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "shar-production-metadata-mcp",
+      "name": "SHAR Production Metadata",
+      "publisher": "SHAR Production",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "parlayapi-mcp",
+      "name": "ParlayAPI MCP",
+      "publisher": "ParlayAPI",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT (server code; underlying sports data subject to API terms)",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "id": "api-market-mcp-server",
+      "name": "API.market MCP Server",
+      "publisher": "API.market (Noveum)",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "takhrij",
+      "name": "Takhrij",
+      "publisher": "Mustafa Çor (codercor)",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "revenue-scout-mcp",
+      "name": "Revenue Scout MCP",
+      "publisher": "Akii Technologies (Revenue Scout)",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "none",
+      "license": "Hosted service (no public source)",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "web2md-mcp-server",
+      "name": "Web2MD",
+      "publisher": "Web2MD (io-oi-ai)",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "monorepo",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "moltskin-browser",
+      "name": "Moltskin Browser",
+      "publisher": "Orlando Liu (yushui2022)",
+      "category": "Browser Automation",
+      "source": "official",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "id": "bitpont-mcp",
+      "name": "Bitpont",
+      "publisher": "Bitpont",
+      "category": "Finance & Payments",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "repoKind": "none",
+      "license": "Hosted service (no public source)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "handoff-ledger-mcp",
+      "name": "Handoff Ledger MCP",
+      "publisher": "Klika-Wong",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "appweft",
+      "name": "App Weft",
+      "publisher": "Vishal BG (vishalbg02)",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "Apache-2.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "angel-mail",
+      "name": "Angel Mail",
+      "publisher": "Angel Mail (PirateKing44)",
+      "category": "Communication",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "AGPL-3.0",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "inplain",
+      "name": "Inplain",
+      "publisher": "Inplain (io-oi-ai)",
+      "category": "Productivity",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 3,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "datumguard",
+      "name": "DatumGuard",
+      "publisher": "tjwnsdhfz",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "pitstop-queue",
+      "name": "Pitstop for Claude Code",
+      "publisher": "jackpas23",
+      "category": "Developer Tools",
+      "source": "community",
+      "runtime": "python",
+      "transports": [
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "spdown",
+      "name": "SPDown",
+      "publisher": "SPDown (lxmjdh001)",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "go",
+      "transports": [
+        "streamable-http",
+        "stdio"
+      ],
+      "repoKind": "source",
+      "license": "No license file published in the repository",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-19"
+    }
+  ]
+}

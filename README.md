@@ -34,7 +34,17 @@ Every launch command published on MCP-Bridge is verified against a real, publish
 | **Native MCP Server Index** | 99 hand-verified MCP servers (npm, PyPI, crates.io, Docker/GHCR, Homebrew, Streamable HTTP) with setup caveats and health checks | [mcpbridge.org/mcp-server](https://mcpbridge.org/mcp-server/) |
 | **Server Comparison** | Compare native MCP servers side-by-side by transport, auth model, stars, and verification details | [mcpbridge.org/compare-servers](https://mcpbridge.org/compare-servers/) |
 | **Framework Rules** | 28 ready-to-use `.cursorrules` templates for React, Next.js, TypeScript, Python, Rust, Go, and more | [mcpbridge.org/rules](https://mcpbridge.org/rules/) |
-| **Technical Docs & Blog** | 8 engineering guides and 25 articles covering MCP architecture, authentication, Docker hardening, and ecosystem research | [mcpbridge.org/docs](https://mcpbridge.org/docs/) · [Blog](https://mcpbridge.org/blog/) |
+| **Technical Docs & Blog** | 8 engineering guides and 26 articles covering MCP architecture, authentication, Docker hardening, and ecosystem research | [mcpbridge.org/docs](https://mcpbridge.org/docs/) · [Blog](https://mcpbridge.org/blog/) |
+
+---
+
+## Open Research Datasets
+
+MIT-licensed, reproducible snapshots generated directly from the verified MCP-Bridge catalog and static config auditor:
+
+- **[`data/mcp-security-audit-2026-12.json`](./data/mcp-security-audit-2026-12.json)** — Full 99-server security & supply-chain audit dataset (`summary` aggregates, `auditAgentConfig` baseline grades, `AUDIT_MODEL_RATES` token-tax comparison, and 99 server rows)
+- **[`data/mcp-security-audit-2026-12.csv`](./data/mcp-security-audit-2026-12.csv)** — RFC-4180 99-row CSV export for Python, pandas, DuckDB, or Excel
+- **Companion Report:** [MCP Security & Supply-Chain Audit: 99 Servers (Dec 2026)](https://mcpbridge.org/blog/mcp-security-supply-chain-audit-99-servers/)
 
 ---
 
@@ -171,6 +181,9 @@ Every submission is live-verified before publication (registry lookup on npm/PyP
 mcp-bridge-docs/
 ├── assets/
 │   └── logo.svg                        # MCP-Bridge emblem
+├── data/
+│   ├── mcp-security-audit-2026-12.json # 99-server security audit dataset (JSON)
+│   └── mcp-security-audit-2026-12.csv  # 99-server security audit dataset (CSV)
 ├── docs/
 │   ├── openapi-to-mcp.md               # OpenAPI → MCP conversion guide
 │   ├── client-setup.md                 # Multi-client MCP configuration matrix

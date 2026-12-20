@@ -1,0 +1,100 @@
+id,name,publisher,category,source,runtime,transports,repoKind,license,requiresApiKey,requiredEnvCount,totalEnvCount,usesNpx,usesUnpinnedNpx,hasRemoteUrl,defaultConfigGrade,defaultFindingRuleIds,verifiedAt
+mcp-everything,Everything Reference,Model Context Protocol maintainers,Developer Tools,official,npm,stdio|streamable-http,monorepo,MIT / Apache-2.0 (project relicensing in progress),false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+filesystem-mcp-server,Filesystem,Model Context Protocol maintainers,Developer Tools,official,npm,stdio,monorepo,MIT / Apache-2.0 (project relicensing in progress),false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+memory-mcp-server,Memory Knowledge Graph,Model Context Protocol maintainers,AI & ML,official,npm,stdio,monorepo,MIT / Apache-2.0 (project relicensing in progress),false,0,1,true,true,false,A,npx-unpinned-package,2026-09-11
+mcp-server-sequentialthinking,Sequential Thinking,Model Context Protocol maintainers,AI & ML,official,npm,stdio,monorepo,MIT / Apache-2.0 (project relicensing in progress),false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+mcp-fetch,Fetch,Model Context Protocol maintainers,Browser Automation,official,python,stdio,monorepo,MIT,false,0,0,false,false,false,A+,,2026-09-11
+mcp-server-git,Git,Model Context Protocol maintainers,Developer Tools,official,python,stdio,monorepo,MIT,false,0,0,false,false,false,A+,,2026-09-11
+mcp-server-time,Time,Model Context Protocol maintainers,Productivity,official,python,stdio,monorepo,MIT,false,0,0,false,false,false,A+,,2026-09-11
+github-mcp-server,GitHub MCP Server,GitHub,Developer Tools,official,docker,stdio|streamable-http,source,MIT,true,1,1,false,false,true,A+,,2026-09-11
+playwright-mcp-server,Playwright MCP,Microsoft,Browser Automation,official,npm,stdio|streamable-http,source,Apache-2.0,false,0,0,true,true,false,A,npx-missing-yes|npx-unpinned-package,2026-09-11
+chrome-devtools-mcp,Chrome DevTools MCP,Chrome DevTools team (Google),Browser Automation,official,npm,stdio,source,Apache-2.0,false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+notion-mcp-server,Notion MCP Server,Notion,Productivity,official,npm,stdio|streamable-http,source,MIT,true,1,1,true,true,false,A,npx-unpinned-package,2026-09-11
+supabase-mcp-server,Supabase MCP Server,Supabase,Databases,official,other,streamable-http,source,Apache-2.0,true,0,0,false,false,true,A+,,2026-09-11
+stripe-mcp-server,Stripe MCP Server,Stripe,Finance & Payments,official,other,streamable-http,source,MIT,true,0,0,false,false,true,A+,,2026-09-11
+cloudflare-mcp-server,Cloudflare MCP Servers,Cloudflare,Cloud Infrastructure,official,other,streamable-http,source,Apache-2.0,true,0,0,false,false,true,A+,,2026-09-11
+sentry-mcp-server,Sentry MCP Server,Sentry,Developer Tools,official,npm,stdio|streamable-http,source,FSL-1.1-ALv2,true,1,2,true,true,true,A,npx-missing-yes|npx-unpinned-package,2026-09-11
+figma-mcp-server,Figma MCP Server,Figma,Design & Creative,official,other,streamable-http,guide,Hosted service (usage guide repository),true,0,0,false,false,true,A+,,2026-09-11
+linear-mcp-server,Linear MCP Server,Linear,Productivity,official,other,streamable-http,none,Hosted service (no public source),true,0,0,false,false,true,A+,,2026-09-11
+brave-search-mcp,Brave Search MCP Server,Brave,Data & Analytics,official,npm,stdio|streamable-http,source,MIT,true,1,2,true,true,false,A,npx-unpinned-package,2026-09-11
+exa-mcp-server,Exa MCP Server,Exa,Data & Analytics,official,other,streamable-http|stdio,source,MIT,true,0,0,false,false,true,A+,,2026-09-11
+firecrawl-mcp-server,Firecrawl MCP Server,Firecrawl,Browser Automation,official,npm,stdio|streamable-http,source,MIT,true,1,2,true,true,false,A,npx-unpinned-package,2026-09-11
+context7,Context7,Upstash,Developer Tools,official,npm,stdio|streamable-http,source,MIT,true,0,0,true,true,true,A,npx-unpinned-package,2026-09-11
+postgres-mcp-server,Postgres MCP Pro,Crystal DBA,Databases,community,python,stdio|streamable-http,source,MIT,true,1,1,false,false,false,A+,,2026-09-11
+dbhub,DBHub,Bytebase,Databases,community,npm,stdio|streamable-http,source,MIT,false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+mcp-server-mongodb,MongoDB MCP Server,MongoDB,Databases,official,npm,stdio|streamable-http,source,Apache-2.0,true,0,3,true,true,false,A,npx-unpinned-package,2026-09-11
+redis-mcp-server,Redis MCP Server,Redis,Databases,official,python,stdio,source,MIT,false,0,3,false,false,false,A+,,2026-09-11
+mcp-server-neo4j,Neo4j Cypher MCP Server,Neo4j Labs,Databases,official,python,stdio|streamable-http,monorepo,MIT,true,3,4,false,false,false,A+,,2026-09-11
+mcp-server-pinecone,Pinecone MCP Server,Pinecone,AI & ML,official,npm,stdio,source,Apache-2.0,true,1,1,true,true,false,A,npx-unpinned-package,2026-09-11
+mcp-server-snowflake,Snowflake MCP Server,Snowflake,Data & Analytics,official,other,streamable-http,none,Managed Snowflake service,true,0,0,false,false,true,A+,,2026-12-16
+clickhouse-mcp-server,ClickHouse MCP Server,ClickHouse,Data & Analytics,official,python,stdio|streamable-http,source,Apache-2.0,true,3,6,false,false,false,A+,,2026-09-11
+mcp-server-airtable,Airtable MCP Server,Adam Jones (domdomegg),Productivity,community,npm,stdio|streamable-http,source,MIT,true,1,1,true,true,false,A,npx-unpinned-package,2026-09-11
+grafana-mcp-server,Grafana MCP Server,Grafana Labs,Cloud Infrastructure,official,python,stdio|streamable-http,source,Apache-2.0,true,2,2,false,false,false,A+,,2026-09-11
+docker-mcp-server,Docker MCP Gateway,Docker,Cloud Infrastructure,official,docker,stdio|streamable-http,source,MIT,false,0,0,false,false,false,A+,,2026-09-11
+awslabs-mcp,AWS Documentation MCP Server,AWS Labs,Cloud Infrastructure,official,python,stdio,monorepo,Apache-2.0,false,0,2,false,false,false,A+,,2026-09-11
+slack-mcp-server,Slack MCP Server,Dmitrii Korotovskii (korotovsky),Communication,community,npm,stdio|streamable-http,source,MIT,true,1,2,true,true,false,A,npx-unpinned-package,2026-09-11
+n8n-mcp,n8n-MCP,Romuald Członkowski (czlonkowski),Productivity,community,npm,stdio|streamable-http,source,MIT,false,1,3,true,true,false,A,npx-missing-yes|npx-unpinned-package,2026-09-11
+serena,Serena,Oraios AI,Developer Tools,community,python,stdio|streamable-http,source,MIT,false,0,0,false,false,false,A+,,2026-09-11
+xcodebuildmcp,XcodeBuildMCP,Sentry (getsentry),Developer Tools,community,npm,stdio,source,MIT,false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+browser-tools-mcp,BrowserTools MCP,AgentDesk AI,Browser Automation,community,npm,stdio,source,MIT,false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+brightdata-mcp,Bright Data MCP Server,Bright Data,Browser Automation,official,npm,stdio|streamable-http,source,MIT,true,1,2,true,true,true,A,npx-missing-yes|npx-unpinned-package,2026-09-11
+apify-mcp-server,Apify MCP Server,Apify,Data & Analytics,official,npm,stdio|streamable-http,source,MIT,true,1,1,true,true,true,A,npx-missing-yes|npx-unpinned-package,2026-09-11
+mcp-searxng,SearXNG MCP Server,Ihor Sokoliuk,Data & Analytics,community,npm,stdio|streamable-http,source,MIT,false,1,1,true,true,false,A,npx-unpinned-package,2026-09-11
+arxiv-mcp-server,arXiv MCP Server,Joe Blazick (blazickjp),AI & ML,community,python,stdio,source,Apache-2.0,false,0,0,false,false,false,A+,,2026-09-11
+google-workspace-mcp,Google Workspace MCP Server,Taylor Wilsdon,Productivity,community,python,stdio|streamable-http,source,MIT,true,2,2,false,false,false,A+,,2026-09-11
+mcp-obsidian,Obsidian,Markus Pfundstein,Productivity,community,python,stdio,source,MIT,true,1,3,false,false,false,A+,,2026-09-11
+excel-mcp-server,Excel MCP Server,Haris Musa,Productivity,community,python,stdio|streamable-http,source,MIT,false,0,1,false,false,false,A+,,2026-09-11
+mcp-server-chart,AntV Chart MCP Server,AntV (Ant Group),Design & Creative,official,npm,stdio|streamable-http,source,MIT,false,0,1,true,true,false,A,npx-unpinned-package,2026-09-11
+graphify,Graphify,Graphify Labs,Developer Tools,community,python,stdio|streamable-http,source,Apache-2.0,false,0,0,false,false,false,A+,,2026-09-11
+mcp-proxy,mcp-proxy,Sergey Parfenyuk (sparfenyuk),Developer Tools,community,python,stdio|streamable-http,source,MIT,false,0,1,false,false,false,A+,,2026-09-11
+tradingview-mcp,TradingView MCP,Ahmet Taner Atila (atilaahmettaner),Finance & Payments,community,python,stdio|streamable-http,source,MIT,false,0,1,false,false,true,A+,,2026-09-11
+deepseek-mcp-server,DeepSeek MCP Server,arikusi,AI & ML,community,npm,stdio|streamable-http,source,MIT,true,1,2,true,true,false,A,npx-unpinned-package,2026-09-11
+maverick-mcp,MaverickMCP,wshobson,Finance & Payments,community,docker,stdio|streamable-http,source,MIT,false,0,2,false,false,false,A+,,2026-09-11
+headroom,Headroom,Headroom Labs,AI & ML,community,python,stdio,source,Apache-2.0,false,0,0,false,false,false,A+,,2026-09-11
+mcp-server-odoo,Odoo MCP Server,ivnvxd,Productivity,community,python,stdio|streamable-http,source,MPL-2.0,true,1,3,false,false,false,A+,,2026-09-11
+blender-mcp,Blender MCP,Siddharth Ahuja (ahujasid),Design & Creative,community,python,stdio,source,MIT,false,0,2,false,false,false,A+,,2026-09-11
+arch-mcp,Arch Linux MCP Server,nihalxkumar,Developer Tools,community,python,stdio,source,GPL-3.0-only OR MIT,false,0,0,false,false,false,A+,,2026-09-11
+academia-mcp,Academia MCP,Ilya Gusev,AI & ML,community,python,stdio|streamable-http,source,Apache-2.0,false,0,2,false,false,false,A+,,2026-09-11
+octocode,Octocode,Muvon,Developer Tools,community,other,stdio,source,Apache-2.0,false,0,1,false,false,false,A+,,2026-09-11
+spotify-mcp-server,Spotify MCP Server,marcelmarais,Productivity,community,npm,stdio,source,No license file published in the repository,true,0,0,false,false,false,A+,,2026-09-11
+1mcpserver,1 MCP Server,particlefuture,Developer Tools,community,npm,stdio|streamable-http,source,Apache-2.0,false,0,0,true,true,true,A,npx-unpinned-package,2026-09-11
+context-mode,Context Mode,Mert Koseoglu (mksglu),Developer Tools,community,npm,stdio,source,Elastic-2.0,false,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+scrapling,Scrapling,D4Vinci,Browser Automation,community,python,stdio|streamable-http,source,BSD-3-Clause,false,0,0,false,false,false,A+,,2026-09-11
+mcp-bigquery-server,BigQuery MCP Server,Oredata (ergut),Data & Analytics,community,npm,stdio,source,MIT,true,0,0,true,true,false,A,npx-unpinned-package,2026-09-11
+claude-code-ultimate-guide,Claude Code Ultimate Guide,Florian Bruniaux,Developer Tools,community,npm,stdio,source,CC-BY-SA-4.0,false,0,0,true,true,false,A,npx-unpinned-package,2026-12-13
+concord-mcp,Concord MCP,Concord AI,Developer Tools,community,npm,stdio,source,MIT,false,0,0,true,true,false,A,npx-unpinned-package,2026-12-13
+orkas-videostudio,OrkasVideoStudio,Orkas AI,Design & Creative,community,npm,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-13
+emisar-mcp,Emisar MCP Bridge,Andrew Dryga (Emisar),Cloud Infrastructure,official,go,streamable-http|stdio,source,Apache-2.0 (bridge CLI); source-available control plane,true,0,0,false,false,true,A+,,2026-12-13
+ios-agent-mcp,iOS Agent Skill,Nagarjuna Reddy,Developer Tools,community,npm,stdio,source,MIT,false,0,0,true,true,false,A,npx-unpinned-package,2026-12-13
+roamseo,RoamSEO,RoamSEO,Data & Analytics,official,other,streamable-http,guide,MIT (docs and registry metadata); hosted service,false,0,0,false,false,true,A+,,2026-12-13
+decispher,Decispher,Decispher,Developer Tools,official,npm,stdio,none,Proprietary npm package (see package LICENSE),true,1,1,true,true,false,A,npx-unpinned-package,2026-12-13
+sightradar-mcp,SightRadar Face Recognition,SightRadar,AI & ML,official,npm,stdio|streamable-http,source,MIT,true,1,1,true,true,true,A,npx-unpinned-package,2026-12-13
+kunavo-mcp,Kunavo MCP,Kunavo,AI & ML,official,npm,stdio,source,MIT,true,1,1,true,true,false,A,npx-unpinned-package,2026-12-13
+agent-desk,Agent Desk,Yellow Stake,Developer Tools,official,npm,stdio|streamable-http,source,MIT,false,0,0,true,true,true,A,npx-unpinned-package,2026-12-13
+agentkit-mcp,Agentkit MCP,Agikits,Developer Tools,official,npm,stdio,source,MIT,true,1,1,true,true,false,A,npx-unpinned-package,2026-12-13
+nextreset-mcp,NextReset MCP,NextReset (Ibunao),Data & Analytics,community,python,stdio,source,Custom open dataset license (see repository LICENSE),false,0,0,false,false,false,A+,,2026-12-13
+kilobat-cli,Kilobat CLI,Philip Seifi,Developer Tools,community,other,stdio,source,GPL-3.0,false,0,0,false,false,false,A+,,2026-12-13
+agentfem-mcp,AgentFEM MCP,Haoming Luo,Data & Analytics,community,python,stdio,source,Apache-2.0,false,1,1,false,false,false,A+,,2026-12-13
+hyperconsciousness,Hyperconsciousness,Louis Beaumont,Developer Tools,community,other,stdio|streamable-http,source,MIT,false,0,0,false,false,false,A+,,2026-12-13
+blockvectra,BlockVectra,BlockVectra,Developer Tools,official,npm,stdio|streamable-http,source,MIT,true,0,1,true,true,true,A,npx-unpinned-package,2026-12-13
+papyrio-mcp,Papyrio PDF Tools,Atabek Murtazaev (Papyrio),Productivity,official,npm,stdio,source,MIT,false,0,1,true,true,false,A,npx-unpinned-package,2026-12-13
+parlel,Parlel,Parlel,Productivity,official,other,streamable-http,none,Hosted service (no public source),false,0,0,false,false,true,A+,,2026-12-13
+mcp-dubai,MCP Dubai,Mahdi Salmanzade,Data & Analytics,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-13
+instantreply-mcp,Instant Reply MCP,Instant Reply,Communication,official,npm,stdio,source,MIT,true,0,0,true,true,false,A,npx-unpinned-package,2026-12-13
+unlockflow-mcp,Capital Flow Desk UnlockFlow,Capital Flow Desk,Finance & Payments,community,npm,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-13
+dialmcp,DialMCP,SkillfulAgents (DialMCP),Communication,official,npm,stdio|streamable-http,source,MIT (stdio connector); hosted service,false,0,0,true,true,true,A,npx-unpinned-package,2026-12-13
+shar-production-metadata-mcp,SHAR Production Metadata,SHAR Production,Developer Tools,official,npm,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-13
+parlayapi-mcp,ParlayAPI MCP,ParlayAPI,Data & Analytics,official,python,stdio,source,MIT (server code; underlying sports data subject to API terms),true,0,1,false,false,false,A+,,2026-12-13
+api-market-mcp-server,API.market MCP Server,API.market (Noveum),Developer Tools,official,npm,stdio|streamable-http,source,MIT,true,1,1,true,true,true,A,npx-unpinned-package,2026-12-16
+takhrij,Takhrij,Mustafa Çor (codercor),Developer Tools,official,other,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-16
+revenue-scout-mcp,Revenue Scout MCP,Akii Technologies (Revenue Scout),Data & Analytics,official,other,streamable-http,none,Hosted service (no public source),true,0,0,false,false,true,A+,,2026-12-16
+web2md-mcp-server,Web2MD,Web2MD (io-oi-ai),Developer Tools,official,npm,stdio,monorepo,MIT,true,1,1,true,true,false,A,npx-unpinned-package,2026-12-16
+moltskin-browser,Moltskin Browser,Orlando Liu (yushui2022),Browser Automation,official,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-16
+bitpont-mcp,Bitpont,Bitpont,Finance & Payments,official,other,streamable-http|stdio,none,Hosted service (no public source),false,0,0,false,false,true,A+,,2026-12-19
+handoff-ledger-mcp,Handoff Ledger MCP,Klika-Wong,Developer Tools,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-19
+appweft,App Weft,Vishal BG (vishalbg02),Developer Tools,community,python,stdio,source,Apache-2.0,false,0,0,false,false,false,A+,,2026-12-19
+angel-mail,Angel Mail,Angel Mail (PirateKing44),Communication,official,other,streamable-http,source,AGPL-3.0,true,0,0,false,false,true,A+,,2026-12-19
+inplain,Inplain,Inplain (io-oi-ai),Productivity,official,npm,stdio,source,MIT,true,0,3,false,false,false,A+,,2026-12-19
+datumguard,DatumGuard,tjwnsdhfz,Developer Tools,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-19
+pitstop-queue,Pitstop for Claude Code,jackpas23,Developer Tools,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-19
+spdown,SPDown,SPDown (lxmjdh001),Data & Analytics,official,go,streamable-http|stdio,source,No license file published in the repository,false,0,0,false,false,true,A+,,2026-12-19
