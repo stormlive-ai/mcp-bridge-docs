@@ -20,14 +20,14 @@
 
 ## What Is MCP-Bridge?
 
-**[mcpbridge.org](https://mcpbridge.org/)** is an open developer resource for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — helping you connect REST APIs and native MCP servers to **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **VS Code**, **OpenAI Codex CLI**, **Google Antigravity**, **Gemini CLI**, and **OpenCode** without guesswork.
+**[mcpbridge.org](https://mcpbridge.org/)** is an open developer resource for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) — helping you connect REST APIs and native MCP servers to **Claude Code**, **Google Antigravity**, **Command Code**, **OpenCode**, **OpenAI Codex CLI**, **Gemini CLI**, **Claude Desktop**, **Cursor**, **Windsurf**, and **VS Code** without guesswork.
 
 Every launch command published on MCP-Bridge is verified against a real, published package (official vendor MCP servers first, cloud-provider servers for AWS/Azure, and the open-source `@ivotoby/openapi-mcp-server` bridge for arbitrary OpenAPI specs).
 
 | Resource | What's Inside | Link |
 | :--- | :--- | :--- |
 | **OpenAPI → MCP Converter** | Paste any OpenAPI 3.0 / 3.1 JSON or YAML spec to generate an MCP config — runs 100% locally in your browser | [mcpbridge.org/convert](https://mcpbridge.org/convert/) |
-| **9-Harness Config Validator** | Validate JSON syntax, catch leaked secrets, and translate configs (including Codex CLI TOML) across 9 MCP harnesses | [mcpbridge.org/tools/validator](https://mcpbridge.org/tools/validator/) |
+| **10-Harness Config Validator** | Validate JSON syntax, catch leaked secrets, and translate configs (including Codex CLI TOML) across 10 MCP harnesses | [mcpbridge.org/tools/validator](https://mcpbridge.org/tools/validator/) |
 | **MCP Protocol Tester** | Test JSON-RPC 2.0 and MCP `2026-07-28` `server/discover` payloads, `inputSchema` args, and `Mcp-Method` curl snippets | [mcpbridge.org/tools/mcp-tester](https://mcpbridge.org/tools/mcp-tester/) |
 | **Token Cost Calculator** | Estimate MCP tool-schema context tokens and monthly model costs across Claude 5.5, GPT-6.x/Codex, and Gemini 4 | [mcpbridge.org/tools/token-calculator](https://mcpbridge.org/tools/token-calculator/) |
 | **API Integration Directory** | 1,019 public API guides with verified launch commands, OS config paths, env vars, and machine-readable `/config/{api}.json` URLs | [mcpbridge.org/directory](https://mcpbridge.org/directory/) |
