@@ -48,9 +48,9 @@ Every launch command published on MCP-Bridge is verified against a real, publish
 
 MIT-licensed, reproducible snapshots generated directly from the verified MCP-Bridge catalog and static config auditor:
 
-- **[`data/mcp-security-audit-2026-12.json`](./data/mcp-security-audit-2026-12.json)** — Full 99-server security & supply-chain audit dataset (`summary` aggregates, `auditAgentConfig` baseline grades, `AUDIT_MODEL_RATES` token-tax comparison, and 99 server rows)
-- **[`data/mcp-security-audit-2026-12.csv`](./data/mcp-security-audit-2026-12.csv)** — RFC-4180 99-row CSV export for Python, pandas, DuckDB, or Excel
-- **Companion Report:** [MCP Security & Supply-Chain Audit: 99 Servers (Dec 2026)](https://mcpbridge.org/blog/mcp-security-supply-chain-audit-99-servers/)
+- **[`data/mcp-security-audit-2026-12.json`](./data/mcp-security-audit-2026-12.json)** — Full 104-server security & supply-chain audit dataset (`summary` aggregates, `auditAgentConfig` baseline grades, `AUDIT_MODEL_RATES` token-tax comparison, and 104 server rows)
+- **[`data/mcp-security-audit-2026-12.csv`](./data/mcp-security-audit-2026-12.csv)** — RFC-4180 104-row CSV export for Python, pandas, DuckDB, or Excel
+- **Companion Report:** [MCP Security & Supply-Chain Audit: 104 Servers (Dec 2026)](https://mcpbridge.org/blog/mcp-security-supply-chain-audit-99-servers/)
 
 ---
 
@@ -188,8 +188,8 @@ mcp-bridge-docs/
 ├── assets/
 │   └── logo.svg                        # MCP-Bridge emblem
 ├── data/
-│   ├── mcp-security-audit-2026-12.json # 99-server security audit dataset (JSON)
-│   └── mcp-security-audit-2026-12.csv  # 99-server security audit dataset (CSV)
+│   ├── mcp-security-audit-2026-12.json # 104-server security audit dataset (JSON)
+│   └── mcp-security-audit-2026-12.csv  # 104-server security audit dataset (CSV)
 ├── docs/
 │   ├── openapi-to-mcp.md               # OpenAPI → MCP conversion guide
 │   ├── client-setup.md                 # Multi-client MCP configuration matrix

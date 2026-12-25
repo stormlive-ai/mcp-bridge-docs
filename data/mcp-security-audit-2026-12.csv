@@ -98,3 +98,8 @@ inplain,Inplain,Inplain (io-oi-ai),Productivity,official,npm,stdio,source,MIT,tr
 datumguard,DatumGuard,tjwnsdhfz,Developer Tools,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-19
 pitstop-queue,Pitstop for Claude Code,jackpas23,Developer Tools,community,python,stdio,source,MIT,false,0,0,false,false,false,A+,,2026-12-19
 spdown,SPDown,SPDown (lxmjdh001),Data & Analytics,official,go,streamable-http|stdio,source,No license file published in the repository,false,0,0,false,false,true,A+,,2026-12-19
+health-vietnam-mcp,Health Vietnam MCP,Health Vietnam (pluginmd),AI & ML,official,other,streamable-http,source,CC-BY-4.0,false,0,0,false,false,true,A+,,2026-12-25
+b2b-influencers,B2B Influencers,B2B Influencers (Tim Keen),Data & Analytics,official,other,streamable-http,none,Hosted service (no public source),false,0,0,false,false,true,A+,,2026-12-25
+martllm,MartLLM,AL Global (MartLLM),AI & ML,official,other,streamable-http,guide,MIT,true,1,1,false,false,true,A+,,2026-12-25
+neomundi-measurement-mcp,NeoMundi Measurement MCP,NeoMundi Labs,Developer Tools,official,other,stdio|streamable-http,source,MIT,true,2,3,false,false,false,A+,,2026-12-25
+sportscore-mcp,SportScore MCP,SportScore (Backspace-me),Data & Analytics,official,npm,stdio|streamable-http,source,MIT,false,0,1,true,true,true,A,npx-unpinned-package,2026-12-25

@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-25",
   "license": "MIT",
   "sourceCatalog": "https://mcpbridge.org/mcp-server/",
   "auditorTool": "https://mcpbridge.org/tools/security-auditor/",
-  "catalogCount": 99,
+  "catalogCount": 104,
   "methodology": "Each verified MCP server in src/data/mcp-servers.data.ts is rendered into a minimal single-server mcp.json config using its documented launch command/args or remoteUrl plus safe ${ENV_VAR} placeholders for declared environment variables (never literal secrets). Each generated config is evaluated by the exact auditAgentConfig(configJson, 'mcp-json') engine from src/lib/config-security-auditor.ts.",
   "summary": {
-    "catalogCount": 99,
+    "catalogCount": 104,
     "sourceBreakdown": {
-      "official": 56,
+      "official": 61,
       "community": 43
     },
     "categoryBreakdown": {
-      "Developer Tools": 31,
-      "Data & Analytics": 14,
+      "Developer Tools": 32,
+      "Data & Analytics": 16,
       "Productivity": 13,
-      "AI & ML": 9,
+      "AI & ML": 11,
       "Browser Automation": 8,
       "Databases": 6,
       "Cloud Infrastructure": 5,
@@ -24,28 +24,28 @@
       "Design & Creative": 4
     },
     "runtimeBreakdown": {
-      "npm": 46,
+      "npm": 47,
       "python": 32,
-      "other": 16,
+      "other": 20,
       "docker": 3,
       "go": 2
     },
     "transportBreakdown": {
+      "dual (stdio + streamable-http)": 46,
       "stdio-only": 45,
-      "dual (stdio + streamable-http)": 44,
-      "streamable-http-only": 10
+      "streamable-http-only": 13
     },
     "supplyChain": {
       "usesNpx": {
-        "count": 41,
-        "pct": 41.4
+        "count": 42,
+        "pct": 40.4
       },
       "npxUnpinned": {
-        "count": 41,
-        "pctOfAll": 41.4,
+        "count": 42,
+        "pctOfAll": 40.4,
         "pctOfNpx": 100,
         "explicitFloatingTag": 8,
-        "bareNoVersionTag": 33
+        "bareNoVersionTag": 34
       },
       "npxPinned": {
         "count": 0,
@@ -54,102 +54,103 @@
       },
       "npxMissingYes": {
         "count": 5,
-        "pctOfNpx": 12.2
+        "pctOfNpx": 11.9
       },
       "usesUvx": {
         "count": 23,
-        "pct": 23.2
+        "pct": 22.1
       },
       "usesUv": {
         "count": 3,
-        "pct": 3
+        "pct": 2.9
       },
       "usesPipOrPythonCmd": {
         "count": 1,
         "pct": 1
       },
       "usesNodeDirect": {
-        "count": 4,
-        "pct": 4
+        "count": 5,
+        "pct": 4.8
       },
       "usesDocker": {
         "count": 2,
-        "pct": 2
+        "pct": 1.9
       },
       "hasRemoteUrl": {
-        "count": 26,
-        "pct": 26.3,
-        "httpsCount": 26,
+        "count": 30,
+        "pct": 28.8,
+        "httpsCount": 30,
         "httpsPct": 100
       },
       "remoteOnlyNoLaunch": {
-        "count": 13,
-        "pct": 13.1
+        "count": 16,
+        "pct": 15.4
       },
       "officialVsCommunity": {
-        "officialNpx": 27,
+        "officialNpx": 28,
         "communityNpx": 14,
-        "officialRemoteUrl": 24,
+        "officialRemoteUrl": 28,
         "communityRemoteUrl": 2,
-        "officialRequiresApiKey": 33,
+        "officialRequiresApiKey": 35,
         "communityRequiresApiKey": 9,
-        "officialWithCaveats": 35,
+        "officialWithCaveats": 39,
         "communityWithCaveats": 34
       }
     },
     "credentials": {
       "requiresApiKey": {
-        "count": 42,
-        "pct": 42.4
+        "count": 44,
+        "pct": 42.3
       },
       "noApiKeyRequired": {
-        "count": 57,
-        "pct": 57.6
+        "count": 60,
+        "pct": 57.7
       },
       "requiredEnvDistribution": {
-        "0": 72,
-        "1": 23,
-        "2": 2,
+        "0": 75,
+        "1": 24,
+        "2": 3,
         "3+": 2
       },
       "optionalOnlyEnvServers": {
-        "count": 16,
-        "pct": 16.2
+        "count": 17,
+        "pct": 16.3
       },
       "zeroEnvServers": {
-        "count": 56,
-        "pct": 56.6
+        "count": 58,
+        "pct": 55.8
       },
-      "totalRequiredEnvVars": 33,
-      "totalEnvVars": 75,
-      "avgRequiredEnvVars": 0.33
+      "totalRequiredEnvVars": 36,
+      "totalEnvVars": 80,
+      "avgRequiredEnvVars": 0.35
     },
     "governance": {
       "repoKindBreakdown": {
-        "source": 81,
+        "source": 84,
         "monorepo": 10,
-        "none": 6,
-        "guide": 2
+        "none": 7,
+        "guide": 3
       },
       "licenseBuckets": {
-        "MIT": 59,
+        "MIT": 62,
         "Apache-2.0": 18,
-        "Proprietary / Hosted Terms": 7,
-        "Other": 5,
+        "Proprietary / Hosted Terms": 8,
+        "Other": 6,
         "MIT / Apache-2.0 (dual)": 4,
         "AGPL / GPL": 3,
         "Unspecified / Missing": 2,
         "BSD": 1
       },
       "exactLicenses": {
-        "MIT": 56,
+        "MIT": 59,
         "Apache-2.0": 17,
-        "Hosted service (no public source)": 4,
+        "Hosted service (no public source)": 5,
         "MIT / Apache-2.0 (project relicensing in progress)": 4,
         "No license file published in the repository": 2,
         "AGPL-3.0": 1,
         "Apache-2.0 (bridge CLI); source-available control plane": 1,
         "BSD-3-Clause": 1,
+        "CC-BY-4.0": 1,
         "CC-BY-SA-4.0": 1,
         "Custom open dataset license (see repository LICENSE)": 1,
         "Elastic-2.0": 1,
@@ -165,15 +166,15 @@
         "Proprietary npm package (see package LICENSE)": 1
       },
       "withCaveats": {
-        "count": 69,
-        "pct": 69.7
+        "count": 73,
+        "pct": 70.2
       }
     },
     "auditorBaseline": {
-      "averageSecurityScore": 96.7,
+      "averageSecurityScore": 96.8,
       "gradeDistribution": {
-        "A+": 58,
-        "A": 41,
+        "A+": 62,
+        "A": 42,
         "B": 0,
         "C": 0,
         "D": 0,
@@ -182,11 +183,11 @@
       "severityTotals": {
         "critical": 0,
         "high": 0,
-        "medium": 46,
+        "medium": 47,
         "info": 0
       },
       "triggeredRuleCounts": {
-        "npx-unpinned-package": 41,
+        "npx-unpinned-package": 42,
         "npx-missing-yes": 5
       }
     },
@@ -2548,6 +2549,120 @@
       "defaultConfigGrade": "A+",
       "defaultFindingRuleIds": [],
       "verifiedAt": "2026-12-19"
+    },
+    {
+      "id": "health-vietnam-mcp",
+      "name": "Health Vietnam MCP",
+      "publisher": "Health Vietnam (pluginmd)",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "CC-BY-4.0",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "b2b-influencers",
+      "name": "B2B Influencers",
+      "publisher": "B2B Influencers (Tim Keen)",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "none",
+      "license": "Hosted service (no public source)",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 0,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "publisher": "AL Global (MartLLM)",
+      "category": "AI & ML",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "streamable-http"
+      ],
+      "repoKind": "guide",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 1,
+      "totalEnvCount": 1,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "neomundi-measurement-mcp",
+      "name": "NeoMundi Measurement MCP",
+      "publisher": "NeoMundi Labs",
+      "category": "Developer Tools",
+      "source": "official",
+      "runtime": "other",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": true,
+      "requiredEnvCount": 2,
+      "totalEnvCount": 3,
+      "usesNpx": false,
+      "usesUnpinnedNpx": false,
+      "hasRemoteUrl": false,
+      "defaultConfigGrade": "A+",
+      "defaultFindingRuleIds": [],
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "sportscore-mcp",
+      "name": "SportScore MCP",
+      "publisher": "SportScore (Backspace-me)",
+      "category": "Data & Analytics",
+      "source": "official",
+      "runtime": "npm",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "repoKind": "source",
+      "license": "MIT",
+      "requiresApiKey": false,
+      "requiredEnvCount": 0,
+      "totalEnvCount": 1,
+      "usesNpx": true,
+      "usesUnpinnedNpx": true,
+      "hasRemoteUrl": true,
+      "defaultConfigGrade": "A",
+      "defaultFindingRuleIds": [
+        "npx-unpinned-package"
+      ],
+      "verifiedAt": "2026-12-25"
     }
   ]
 }
