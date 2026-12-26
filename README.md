@@ -14,6 +14,7 @@
 [![API Guides](https://img.shields.io/badge/API_Guides-1%2C019-38bdf8?style=flat)](https://mcpbridge.org/directory/)
 [![Verified MCP Servers](https://img.shields.io/badge/Verified_MCP_Servers-104-22c55e?style=flat)](https://mcpbridge.org/mcp-server/)
 [![mcp-bridge-parser](https://img.shields.io/npm/v/mcp-bridge-parser?label=mcp-bridge-parser&color=3b82f6)](https://www.npmjs.com/package/mcp-bridge-parser)
+[![MCP-Bridge MCP connector on Glama](https://glama.ai/mcp/connectors/org.mcpbridge/mcp-bridge/badges/score.svg)](https://glama.ai/mcp/connectors/org.mcpbridge/mcp-bridge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 [Live Converter](https://mcpbridge.org/convert/) · [API Directory](https://mcpbridge.org/directory/) · [MCP Servers](https://mcpbridge.org/mcp-server/) · [Docs](https://mcpbridge.org/docs/) · [Submit a Server](https://github.com/stormlive-ai/mcp-bridge-docs/issues/new/choose)
